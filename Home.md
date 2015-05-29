@@ -1,5 +1,3 @@
-# Boilerplate
-
 This is the boilerplate for new transformers.
 
 ## Usage
