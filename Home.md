@@ -12,21 +12,21 @@ To create a new JSTransformer:
   cd boilerplate
   ```
 
-2. Remove `origin`, since we'll have our own
+2. Remove `origin`, since we'll add our own
   ```
   git remote remove origin
   ```
 
-3. Activate Travis CI and Coveralls
-4. Update module name in `package.json` and `README.md`
-5. Create a new GitHub repository without initializing with a `README.md`
-6. Push up your new JSTransformer to GitHub
+3. Update module name in `package.json` and `README.md`
+4. Create a new GitHub repository without initializing with a `README.md`
+5. Push up your new JSTransformer to GitHub
   ```
   git remote add origin git@github.com:jstransformers/jstransformer-NAMEHERE.git
   git push origin master
   ```
 
-7. Let the real fun begin!
+6. Activate Travis CI and Coveralls
+7. Let the fun begin!
 
 ### Update
 
