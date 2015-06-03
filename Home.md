@@ -40,7 +40,6 @@ To update a transform to the latest boilerplate:
 2. Bring in the latest changes from Boilerplate
   ```
   git remote add boilerplate https://github.com/jstransformers/boilerplate.git
-  git fetch --all
   git pull boilerplate master
   ```
 
