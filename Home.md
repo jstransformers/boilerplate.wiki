@@ -32,29 +32,33 @@ To create a new JSTransformer:
 
 To update a transform to the latest boilerplate:
 
-1. Create a new `boilerplate` branch
+1. Bring in the latest changes from Boilerplate
+  ```
+  git pull https://github.com/jstransformers/boilerplate.git master
+  ```
+
+2. Add all changes
+  ```
+  git add -A
+  ```
+
+3. Create a new branch
   ```
   git checkout -b boilerplate
   ```
 
-2. Bring in the latest changes from Boilerplate
-  ```
-  git remote add boilerplate https://github.com/jstransformers/boilerplate.git
-  git pull boilerplate master
-  ```
-
-3. Resolve merge conflicts and update instances of `foo` accordingly
-4. Run tests to ensure everything is working
+4. Resolve all conflicts
+5. Run tests to ensure everything is working
   ```
   npm install
   npm test
   ```
 
-5. Commit your changes and push them up to the `boilerplate` remote
+6. Commit your changes and push them up to the `boilerplate` remote
   ```
   git add -A
   git commit
   git push origin boilerplate
   ```
 
-6. Create a Pull Request with the boilerplate update, and dance! :dancer: 
+7. Create a Pull Request with the boilerplate update, and dance! :dancer: 
