@@ -12,15 +12,16 @@ To create a new JSTransformer:
   cd boilerplate
   ```
 
-2. Remove `origin`, since we'll add our own
+2. Remove the git directory to remove all history
   ```
-  git remote remove origin
+  rm .git
   ```
 
 3. Update module name in `package.json` and `README.md`
 4. Create a new GitHub repository without initializing with a `README.md`
 5. Push up your new JSTransformer to GitHub
   ```
+  git init
   git remote add origin git@github.com:jstransformers/jstransformer-NAMEHERE.git
   git push origin master
   ```
