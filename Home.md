@@ -14,7 +14,7 @@ To create a new JSTransformer:
 
 2. Remove the git directory to remove all history
   ```
-  rm .git
+  rm -rf .git
   ```
 
 3. Update module name in `package.json` and `README.md`
