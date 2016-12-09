@@ -21,7 +21,7 @@ To create a new JSTransformer:
   git push origin master
   ```
 
-1. Activate Travis CI and Coveralls
+1. Activate Travis CI
 1. Let the fun begin!
 
 ### Update
