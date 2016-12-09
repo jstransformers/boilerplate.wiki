@@ -17,8 +17,8 @@ To create a new JSTransformer:
 1. Push up your new JSTransformer to GitHub
   ```
   git init
-  git remote add origin git@github.com:jstransformers/jstransformer-NAMEHERE.git
-  git push origin master
+  git remote add newjstransformer git@github.com:jstransformers/jstransformer-NAMEHERE.git
+  git push newjstransformer master
   ```
 
 1. Activate Travis CI
