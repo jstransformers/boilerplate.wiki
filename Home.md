@@ -12,17 +12,17 @@ To create a new JSTransformer:
   cd boilerplate
   ```
 
-1. Update module name in `package.json` and `README.md`
-1. Create a new GitHub repository without initializing with a `README.md`
-1. Push up your new JSTransformer to GitHub
+2. Update module name in `package.json` and `README.md`
+3. Create a new GitHub repository without initializing with a `README.md`
+4. Push up your new JSTransformer to GitHub
   ```
   git init
   git remote add newjstransformer git@github.com:jstransformers/jstransformer-NAMEHERE.git
   git push newjstransformer master
   ```
 
-1. Activate Travis CI
-1. Let the fun begin!
+5. Activate Travis CI
+6. Let the fun begin!
 
 ### Update
 
@@ -34,24 +34,24 @@ To update a transform to the latest boilerplate:
   git checkout -b boilerplate
   ```
 
-1. Bring in the latest changes from Boilerplate
+2. Bring in the latest changes from Boilerplate
   ```
   git pull https://github.com/jstransformers/boilerplate.git master
   ```
 
-1. Manually resolve merge conflicts
+3. Manually resolve merge conflicts
 
-1. Run tests to ensure everything is working
+4. Run tests to ensure everything is working
   ```
   npm install
   npm test
   ```
 
-1. Commit your changes and push them up to the `boilerplate` remote
+5. Commit your changes and push them up to the `boilerplate` remote
   ```
   git add -A
   git commit
   git push origin boilerplate
   ```
 
-1. Create a Pull Request with the boilerplate update, and dance! :dancer: 
+6. Create a Pull Request with the boilerplate update, and dance! :dancer: 
